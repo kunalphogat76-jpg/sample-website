@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=EB+Garamond:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .contact-input:focus {
+            outline: none;
+            border-bottom-color: #C9A84C;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#c6c6c6",
+                      "on-primary-fixed-variant": "#474747",
+                      "inverse-primary": "#c6c6c6",
+                      "tertiary-container": "#1a1c1c",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#f9f9f9",
+                      "on-primary-container": "#848484",
+                      "surface-container-high": "#e8e8e8",
+                      "on-secondary-fixed-variant": "#584400",
+                      "background": "#f9f9f9",
+                      "primary-container": "#1b1b1b",
+                      "on-background": "#1a1c1c",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#eeeeee",
+                      "outline": "#7e7576",
+                      "on-surface-variant": "#4c4546",
+                      "on-tertiary": "#ffffff",
+                      "inverse-surface": "#2f3131",
+                      "surface-dim": "#dadada",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "tertiary": "#000000",
+                      "surface-variant": "#e2e2e2",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "outline-variant": "#cfc4c5",
+                      "on-primary": "#ffffff",
+                      "surface": "#f9f9f9",
+                      "secondary-fixed-dim": "#e6c364",
+                      "tertiary-fixed": "#e2e2e2",
+                      "on-secondary-container": "#785d00",
+                      "secondary-container": "#fed977",
+                      "secondary": "#755b00",
+                      "surface-container-highest": "#e2e2e2",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#1b1b1b",
+                      "on-secondary-fixed": "#241a00",
+                      "inverse-on-surface": "#f1f1f1",
+                      "surface-container-low": "#f3f3f3",
+                      "on-surface": "#1a1c1c",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#838484",
+                      "primary": "#000000",
+                      "error-container": "#ffdad6",
+                      "primary-fixed": "#e2e2e2",
+                      "secondary-fixed": "#ffe08f",
+                      "surface-tint": "#5e5e5e",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "gold-brand": "#C9A84C"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "container-max": "1200px",
+                      "divider-weight": "1px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "margin-desktop": "64px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-lg": ["EB Garamond"],
+                      "body-lg": ["Inter"],
+                      "display-lg": ["EB Garamond"],
+                      "headline-lg-mobile": ["EB Garamond"],
+                      "display-lg-mobile": ["EB Garamond"],
+                      "headline-md": ["EB Garamond"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-gold-brand selection:text-white">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full rounded-none bg-surface dark:bg-background border-b border-secondary z-50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-on-background">STUDIO</div>
+<nav class="hidden md:flex space-x-10">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors duration-200 ease-in-out" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors duration-200 ease-in-out" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors duration-200 ease-in-out" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors duration-200 ease-in-out" href="#">Services</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-on-background border-b border-primary dark:border-on-background pb-1" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-none font-label-caps text-label-caps uppercase hover:opacity-80 transition-opacity duration-200">Inquire</button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop pt-32 pb-48">
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Content Header -->
+<div class="col-span-12 md:col-span-6 mb-24">
+<h1 class="font-display-lg text-display-lg mb-8">Let's craft something enduring.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Our studio focuses on high-precision design for those who value clarity and intellectual rigor. We are currently accepting select inquiries for the 2025 season.</p>
+</div>
+<!-- Form Section -->
+<div class="col-span-12 md:col-start-8 md:col-span-5">
+<form class="space-y-12" id="contactForm">
+<div class="space-y-12 transition-opacity duration-500" id="formFields">
+<!-- Input 1 -->
+<div class="relative">
+<label class="font-label-caps text-label-caps block mb-2 text-on-surface-variant uppercase" for="name">Full Name</label>
+<input class="contact-input w-full bg-transparent border-0 border-b border-primary py-3 px-0 font-body-md text-body-md placeholder:text-outline-variant focus:ring-0" id="name" name="name" required="" type="text"/>
+</div>
+<!-- Input 2 -->
+<div class="relative">
+<label class="font-label-caps text-label-caps block mb-2 text-on-surface-variant uppercase" for="email">Email Address</label>
+<input class="contact-input w-full bg-transparent border-0 border-b border-primary py-3 px-0 font-body-md text-body-md placeholder:text-outline-variant focus:ring-0" id="email" name="email" required="" type="email"/>
+</div>
+<!-- Input 3 -->
+<div class="relative">
+<label class="font-label-caps text-label-caps block mb-2 text-on-surface-variant uppercase" for="project">Project Type</label>
+<select class="contact-input w-full bg-transparent border-0 border-b border-primary py-3 px-0 font-body-md text-body-md focus:ring-0 appearance-none" id="project" name="project">
+<option value="branding">Brand Identity</option>
+<option value="editorial">Editorial Design</option>
+<option value="digital">Digital Strategy</option>
+<option value="other">General Inquiry</option>
+</select>
+</div>
+<!-- Input 4 -->
+<div class="relative">
+<label class="font-label-caps text-label-caps block mb-2 text-on-surface-variant uppercase" for="message">Message</label>
+<textarea class="contact-input w-full bg-transparent border-0 border-b border-primary py-3 px-0 font-body-md text-body-md placeholder:text-outline-variant focus:ring-0 resize-none" id="message" name="message" required="" rows="4"></textarea>
+</div>
+<button class="w-full md:w-auto bg-primary text-on-primary px-12 py-4 rounded-none font-label-caps text-label-caps uppercase tracking-widest hover:bg-gold-brand transition-colors duration-300" type="submit">
+                            Send Inquiry
+                        </button>
+</div>
+<!-- Success Message -->
+<div class="hidden" id="successMessage">
+<div class="border-l-4 border-gold-brand pl-8 py-4">
+<h2 class="font-headline-lg text-headline-lg text-gold-brand mb-4">Inquiry Received.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Thank you for reaching out. A studio partner will review your message and respond within two business days.</p>
+<button class="mt-12 font-label-caps text-label-caps text-primary border-b border-gold-brand pb-1 hover:opacity-70 transition-opacity" onclick="window.location.reload()" type="button">Back to Start</button>
+</div>
+</div>
+</form>
+</div>
+</div>
+<!-- Section Divider -->
+<div class="w-full h-px bg-gold-brand mt-48"></div>
+<!-- Secondary Info Grid -->
+<div class="grid grid-cols-12 gap-gutter mt-32">
+<div class="col-span-12 md:col-span-3">
+<h3 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-6">Contact Details</h3>
+<ul class="font-body-md text-body-md space-y-2">
+<li>inquiry@studio.design</li>
+<li>+1 (555) 902 4432</li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-3">
+<h3 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-6">Location</h3>
+<ul class="font-body-md text-body-md space-y-2">
+<li>421 Hudson Street</li>
+<li>New York, NY 10014</li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-6">
+<img alt="Office Interior" class="w-full h-64 object-cover filter grayscale contrast-125" data-alt="A monochromatic, high-contrast photograph of a minimalist architectural interior featuring clean lines and stark lighting. The composition is geometric and expansive, showcasing an empty white gallery space with a single thin golden metal sculpture in the corner. The lighting is cold and professional, highlighting the textures of polished concrete and matte white walls. The mood is intellectually sophisticated and quiet." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMlqoE63bk08jAB0ifg_bvw9DqT1J6ByL5_GvebcioOCBQ6qb2KkQamsKV8aj_GAX7MkljOb3AAr5GEJkj2O-5cqcSAj7SnmC28c3Nov0oowr9SgmGcS5LGfNd9zjJUFysBI5lOviAgMrtNz9XQEMgwQ596VFIBxHzZiyNvjwMbuuxB0WWMcG3lku-K6lVQPboWms5zxsj17-an5L8UXrhvAAvfKIL1pkFGtYOz0hqZHR3YlPCaz66x25zO69c8NodOh_W7NCoOvA5"/>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-none bg-primary dark:bg-tertiary-container border-t border-secondary">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center py-margin-desktop px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-primary mb-8 md:mb-0">STUDIO</div>
+<div class="flex flex-col md:flex-row md:items-center space-y-4 md:space-y-0 md:space-x-8">
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all duration-300" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all duration-300" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all duration-300" href="#">LinkedIn</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 mt-8 md:mt-0 uppercase">© 2024 STUDIO. ALL RIGHTS RESERVED.</div>
+</div>
+</footer>
+<script>
+        const form = document.getElementById('contactForm');
+        const formFields = document.getElementById('formFields');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple validation check
+            if (form.checkValidity()) {
+                // Fade out fields
+                formFields.classList.add('opacity-0');
+                
+                setTimeout(() => {
+                    formFields.classList.add('hidden');
+                    successMessage.classList.remove('hidden');
+                    successMessage.classList.add('block');
+                    
+                    // Reset scroll for small screens
+                    window.scrollTo({ top: form.offsetTop - 100, behavior: 'smooth' });
+                }, 500);
+            }
+        });
+    </script>
+</body></html>

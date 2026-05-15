@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interior Era - About</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        .font-headline-md, .font-headline-lg, .font-display-lg, .font-display-lg-mobile, .font-headline-lg-mobile {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-primary-fixed-variant": "#474747",
+                        "inverse-primary": "#c6c6c6",
+                        "tertiary-container": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#ffffff",
+                        "on-primary-container": "#848484",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed-variant": "#584400",
+                        "background": "#ffffff",
+                        "primary-container": "#1b1b1b",
+                        "on-background": "#000000",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eeeeee",
+                        "outline": "#7e7576",
+                        "on-surface-variant": "#4c4546",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "surface-dim": "#dadada",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "tertiary": "#000000",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary": "#ffffff",
+                        "surface": "#ffffff",
+                        "secondary-fixed-dim": "#e6c364",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#785d00",
+                        "secondary-container": "#fed977",
+                        "secondary": "#C9A84C",
+                        "surface-container-highest": "#e2e2e2",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-secondary-fixed": "#241a00",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-container-low": "#f3f3f3",
+                        "on-surface": "#000000",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#838484",
+                        "primary": "#000000",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e2e2e2",
+                        "secondary-fixed": "#ffe08f",
+                        "surface-tint": "#5e5e5e",
+                        "tertiary-fixed-dim": "#c6c6c7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1200px",
+                        "divider-weight": "1px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter", "sans-serif"],
+                        "label-caps": ["Inter", "sans-serif"],
+                        "headline-lg": ["Cormorant Garamond", "serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display-lg": ["Cormorant Garamond", "serif"],
+                        "headline-lg-mobile": ["Cormorant Garamond", "serif"],
+                        "display-lg-mobile": ["Cormorant Garamond", "serif"],
+                        "headline-md": ["Cormorant Garamond", "serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+    <!-- TopNavBar Navigation Shell -->
+    <nav class="sticky top-0 w-full rounded-none bg-surface border-b border-secondary z-50">
+        <div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+            <a href="index.html" class="font-headline-md text-headline-md tracking-tighter text-primary">STUDIO</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <!-- Navigation Links -->
+                <a href="index.html" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Home</a>
+                <a href="portfolio.html" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Portfolio</a>
+                <a href="about.html" class="font-label-caps text-label-caps text-primary border-b border-secondary pb-1">About</a>
+                <a href="services.html" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Services</a>
+                <a href="contact.html" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+            </div>
+            <a href="contact.html" class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps hover:bg-secondary transition-opacity">Inquire</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-32">
+        <!-- Hero Section / Header -->
+        <div class="mb-16 md:mb-32">
+            <p class="font-label-caps text-label-caps text-secondary mb-4">ESTABLISHED 2014</p>
+            <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg max-w-4xl text-primary">Architecture and design for the quiet contemplative.</h1>
+        </div>
+
+        <!-- Gold Divider -->
+        <div class="w-full h-px bg-secondary mb-16 md:mb-32"></div>
+
+        <!-- Two-Column About Section -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+            <!-- Professional Portrait -->
+            <div class="md:col-span-5 order-2 md:order-1">
+                <div class="aspect-[4/5] bg-surface-container overflow-hidden border border-primary">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiLAsRziD1wnGXy37Z-aeDmS_byaQ7Y59UYmxehP2ReLhM2JC-JACn-kAfOiqBZ7tDy1WEsY0QXufdy1u3BO5htctrm8_PLGy9WgcBrIiavjtT8kCyJ1V81Zlb9vspOVZpOSUpQoK_zRzPwe-Ei9FyVWSWeeAUy6FvrEAsnPNSXTak_1cq1AMkqHt-JIgjSWtnHQY43Qzts7DUbzyS2bmJN_54VRRNJvdRDSJpqQGz9S4hxWEU-NsR4XUfLtRMTzxKRWCIyLftMV-i" class="w-full h-full object-cover grayscale" data-alt="A sophisticated black and white professional portrait of a creative director in a high-fashion minimalist style. The subject is wearing a sharp, structured black blazer against a clean, off-white gallery wall. The lighting is dramatic yet soft, creating elegant shadows that emphasize facial structure and a calm, authoritative expression. The overall aesthetic is editorial and timeless." />
+                </div>
+                <p class="font-label-caps text-label-caps mt-4 text-on-surface-variant italic">Photography by Elena Rossi, Milan.</p>
+            </div>
+
+            <!-- Biography Content -->
+            <div class="md:col-span-6 md:col-start-7 order-1 md:order-2 flex flex-col space-y-8">
+                <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">We believe in the power of restraint.</h2>
+                <div class="space-y-6">
+                    <p class="font-body-lg text-body-lg text-on-surface">
+                        STUDIO was founded on the principle that true luxury is found in clarity. In a world of increasing digital noise, we specialize in physical and digital spaces that provide a sanctuary for the mind.
+                    </p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Our approach is deeply rooted in the interplay of light, material, and negative space. Every line drawn and every surface chosen serves a singular purpose: to elevate the human experience through geometric precision and tactile honesty. 
+                    </p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Led by Principal Designer Julian Vane, the studio has spent a decade refining an editorial aesthetic that bridges the gap between high-fashion conceptualism and functional architecture. We don't just build; we curate environments that stand as timeless artifacts.
+                    </p>
+                </div>
+
+                <!-- Credentials / Lists -->
+                <div class="pt-8 space-y-4">
+                    <div class="w-full h-px bg-secondary opacity-30"></div>
+                    <div class="flex justify-between items-center py-2">
+                        <span class="font-label-caps text-label-caps">AWARDS</span>
+                        <span class="font-body-md text-body-md italic text-on-surface-variant">Aga Khan Architecture Award, 2021</span>
+                    </div>
+                    <div class="w-full h-px bg-secondary opacity-30"></div>
+                    <div class="flex justify-between items-center py-2">
+                        <span class="font-label-caps text-label-caps">LOCATION</span>
+                        <span class="font-body-md text-body-md italic text-on-surface-variant">Stockholm / New York</span>
+                    </div>
+                    <div class="w-full h-px bg-secondary opacity-30"></div>
+                </div>
+
+                <div class="pt-8">
+                    <button class="group inline-flex items-center space-x-4 border-b border-secondary pb-1 hover:opacity-70 transition-opacity">
+                        <span class="font-label-caps text-label-caps text-primary uppercase">Read the Full Manifesto</span>
+                        <span class="material-symbols-outlined text-secondary">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secondary Gallery Section (Asymmetric Bento-like layout) -->
+        <section class="mt-32 grid grid-cols-1 md:grid-cols-12 gap-gutter">
+            <div class="md:col-span-8">
+                <div class="aspect-video bg-surface-container overflow-hidden border border-primary">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX9bL6tsybY4xGAv81MH4LQCY4zsMtxpZYhh9nYEtG8oxVikorNIlJi1qpoiuR3f0aYntBzRELSXrQz95jtmbfpgWLmOhQwYA-mKBagk7iJB0Lo6prcathY3uvKUEK0awdmwVhlBYsnM07GFoYjKHIbpoavzsQdlSLToZhYNZQA03K3hrY7Mr-D4uWNYKKhgoaklqjXPYTi9eKaaJmeF7ebrlnSZ_rKvVb7S-n6xv19BNDFqU0tGJz3onfdWkWbKsBGURIboTTsqi2" class="w-full h-full object-cover" data-alt="An ultra-minimalist architectural studio workspace featuring a large raw concrete table illuminated by soft, natural northern light from a floor-to-ceiling window. The space is uncluttered, with only a few graphite sketches and a single black designer chair. The walls are a textured off-white, and the atmosphere is one of intellectual focus and quiet creative rigor." />
+                </div>
+            </div>
+            <div class="md:col-span-4 flex flex-col justify-end">
+                <h3 class="font-headline-md text-headline-md mb-4 italic text-primary">The process is the product.</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">We treat every commission as a research project, delving into the site's history and the inherent properties of the materials we select.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Navigation Shell -->
+    <footer class="w-full rounded-none bg-primary border-t border-secondary">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center py-margin-desktop px-margin-desktop max-w-container-max mx-auto">
+            <div class="mb-8 md:mb-0">
+                <div class="font-headline-md text-headline-md text-on-primary mb-2">STUDIO</div>
+                <p class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70">© 2024 STUDIO. ALL RIGHTS RESERVED.</p>
+            </div>
+            <div class="flex flex-col md:flex-row md:space-x-12 space-y-4 md:space-y-0">
+                <div class="flex flex-col space-y-2">
+                    <span class="font-label-caps text-label-caps text-on-primary mb-2">Legal</span>
+                    <a href="#" class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all">Privacy Policy</a>
+                    <a href="#" class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all">Terms of Service</a>
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <span class="font-label-caps text-label-caps text-on-primary mb-2">Social</span>
+                    <a href="#" class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all">Instagram</a>
+                    <a href="#" class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

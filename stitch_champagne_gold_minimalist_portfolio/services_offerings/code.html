@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=EB+Garamond:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            color: #C9A84C;
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+        .gold-divider {
+            height: 1px;
+            background-color: #C9A84C;
+            width: 100%;
+        }
+        .custom-underline {
+            position: relative;
+            text-decoration: none;
+        }
+        .custom-underline::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: #C9A84C;
+            transition: height 0.2s ease;
+        }
+        .custom-underline:hover::after {
+            height: 2px;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "primary-fixed-dim": "#c6c6c6",
+                "on-primary-fixed-variant": "#474747",
+                "inverse-primary": "#c6c6c6",
+                "tertiary-container": "#1a1c1c",
+                "on-error": "#ffffff",
+                "on-secondary": "#ffffff",
+                "surface-bright": "#f9f9f9",
+                "on-primary-container": "#848484",
+                "surface-container-high": "#e8e8e8",
+                "on-secondary-fixed-variant": "#584400",
+                "background": "#f9f9f9",
+                "primary-container": "#1b1b1b",
+                "on-background": "#1a1c1c",
+                "on-error-container": "#93000a",
+                "surface-container": "#eeeeee",
+                "outline": "#7e7576",
+                "on-surface-variant": "#4c4546",
+                "on-tertiary": "#ffffff",
+                "inverse-surface": "#2f3131",
+                "surface-dim": "#dadada",
+                "on-tertiary-fixed-variant": "#454747",
+                "tertiary": "#000000",
+                "surface-variant": "#e2e2e2",
+                "on-tertiary-fixed": "#1a1c1c",
+                "outline-variant": "#cfc4c5",
+                "on-primary": "#ffffff",
+                "surface": "#f9f9f9",
+                "secondary-fixed-dim": "#e6c364",
+                "tertiary-fixed": "#e2e2e2",
+                "on-secondary-container": "#785d00",
+                "secondary-container": "#fed977",
+                "secondary": "#755b00",
+                "surface-container-highest": "#e2e2e2",
+                "error": "#ba1a1a",
+                "on-primary-fixed": "#1b1b1b",
+                "on-secondary-fixed": "#241a00",
+                "inverse-on-surface": "#f1f1f1",
+                "surface-container-low": "#f3f3f3",
+                "on-surface": "#1a1c1c",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary-container": "#838484",
+                "primary": "#000000",
+                "error-container": "#ffdad6",
+                "primary-fixed": "#e2e2e2",
+                "secondary-fixed": "#ffe08f",
+                "surface-tint": "#5e5e5e",
+                "tertiary-fixed-dim": "#c6c6c7"
+            },
+            "borderRadius": {
+                "DEFAULT": "0px",
+                "lg": "0px",
+                "xl": "0px",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "8px",
+                "container-max": "1200px",
+                "divider-weight": "1px",
+                "margin-mobile": "20px",
+                "gutter": "24px",
+                "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                "body-md": ["Inter"],
+                "label-caps": ["Inter"],
+                "headline-lg": ["EB Garamond"],
+                "body-lg": ["Inter"],
+                "display-lg": ["EB Garamond"],
+                "headline-lg-mobile": ["EB Garamond"],
+                "display-lg-mobile": ["EB Garamond"],
+                "headline-md": ["EB Garamond"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-body-md text-on-background">
+<!-- Top Navigation -->
+<header class="sticky top-0 w-full rounded-none bg-surface dark:bg-background border-b border-secondary dark:border-secondary z-50">
+<nav class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-on-background">STUDIO</div>
+<div class="hidden md:flex space-x-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors" href="#">About</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-on-background border-b border-primary dark:border-on-background pb-1" href="#">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-background transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps hover:opacity-80 transition-opacity">Inquire</button>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Section -->
+<section class="py-24 md:py-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block uppercase">Our Expertise</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-8 text-primary">Strategic Design for Modern Brands.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">We transform ambitious ideas into distinctive digital realities through intellectual rigor and a commitment to minimalist excellence.</p>
+</div>
+</div>
+</section>
+<!-- Gold Divider -->
+<div class="gold-divider"></div>
+<!-- Services Grid -->
+<section class="py-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Service Card 1 -->
+<div class="p-8 bg-white border border-primary flex flex-col items-start space-y-6">
+<div class="h-12 w-12 flex items-center justify-center">
+<span class="material-symbols-outlined text-[40px]" data-icon="architecture">architecture</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Brand Identity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Defining the core visual and verbal language of your brand. We build enduring identities that resonate across every touchpoint.</p>
+<ul class="space-y-3 pt-4 w-full">
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Visual Systems</span>
+</li>
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Strategy &amp; Positioning</span>
+</li>
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Brand Guidelines</span>
+</li>
+</ul>
+</div>
+<!-- Service Card 2 -->
+<div class="p-8 bg-white border border-primary flex flex-col items-start space-y-6">
+<div class="h-12 w-12 flex items-center justify-center">
+<span class="material-symbols-outlined text-[40px]" data-icon="brush">brush</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Digital Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Crafting immersive digital experiences that prioritize clarity and user-centric flows without compromising aesthetic integrity.</p>
+<ul class="space-y-3 pt-4 w-full">
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>UI / UX Design</span>
+</li>
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Interactive Prototypes</span>
+</li>
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Design Systems</span>
+</li>
+</ul>
+</div>
+<!-- Service Card 3 -->
+<div class="p-8 bg-white border border-primary flex flex-col items-start space-y-6">
+<div class="h-12 w-12 flex items-center justify-center">
+<span class="material-symbols-outlined text-[40px]" data-icon="photo_camera">photo_camera</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Art Direction</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Editorial-led direction for photography and motion. We curate visual narratives that elevate brand storytelling to art.</p>
+<ul class="space-y-3 pt-4 w-full">
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Content Strategy</span>
+</li>
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Creative Oversight</span>
+</li>
+<li class="flex items-center space-x-2 font-label-caps text-label-caps text-on-surface">
+<span class="w-2 h-[1px] bg-secondary"></span>
+<span>Exhibition Design</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Gold Divider -->
+<div class="gold-divider"></div>
+<!-- Featured Image Section (Asymmetric) -->
+<section class="py-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 order-2 md:order-1">
+<img alt="Minimalist Architecture" class="w-full h-[600px] object-cover" data-alt="A striking minimalist interior space with clean architectural lines and high-contrast lighting. The scene features a vast, white gallery-style room with a singular black sculptural piece at the center. Natural light streams in from floor-to-ceiling windows, creating sharp geometric shadows on the polished concrete floor. The aesthetic is sophisticated, intellectual, and timelessly modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD53V1u0i9CU_LKkqRYbOAAm-Sj56BkX-Ac86VxqY8Cs1AMgQl8448d9LSHvd7uyeXaimcoS2V5vGsddk0ajtEXlYDmoaSBywE7DKi709_ifB6V_VCDymmFny4ChxZ5EKKMPNkKKIMnJfLsEtR-mT07DRqQbCa2-1jePdTimvROcR3OX256LKKl7LQ8lw05Am1jjLGOhEc_vzk1QbLcN8iWxV7vlgT98z-LlVsogFNTl8oFaUCIj8QOQTOPa4rOjZnsjAaP-ARKRjK5"/>
+</div>
+<div class="md:col-span-5 order-1 md:order-2 mb-12 md:mb-0 md:pl-12">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Our Philosophy</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">We believe that true luxury lies in restraint. By stripping away the unnecessary, we reveal the essential character of a brand, creating work that feels both contemporary and enduring.</p>
+<a class="custom-underline font-label-caps text-label-caps text-primary inline-block uppercase" href="#">View Case Studies</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container border-t border-secondary dark:border-secondary">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center py-margin-desktop px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-8 md:mb-0">
+<div class="font-headline-md text-headline-md text-on-primary mb-4">STUDIO</div>
+<p class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70">© 2024 STUDIO. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8">
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+</body></html>

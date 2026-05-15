@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=EB+Garamond:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#c6c6c6",
+                    "on-primary-fixed-variant": "#474747",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary-container": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "on-primary-container": "#848484",
+                    "surface-container-high": "#e8e8e8",
+                    "on-secondary-fixed-variant": "#584400",
+                    "background": "#f9f9f9",
+                    "primary-container": "#1b1b1b",
+                    "on-background": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eeeeee",
+                    "outline": "#7e7576",
+                    "on-surface-variant": "#4c4546",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "tertiary": "#000000",
+                    "surface-variant": "#e2e2e2",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "outline-variant": "#cfc4c5",
+                    "on-primary": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "secondary-fixed-dim": "#e6c364",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-secondary-container": "#785d00",
+                    "secondary-container": "#fed977",
+                    "secondary": "#c9a84c",
+                    "surface-container-highest": "#e2e2e2",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#1b1b1b",
+                    "on-secondary-fixed": "#241a00",
+                    "inverse-on-surface": "#f1f1f1",
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#838484",
+                    "primary": "#000000",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#e2e2e2",
+                    "secondary-fixed": "#ffe08f",
+                    "surface-tint": "#5e5e5e",
+                    "tertiary-fixed-dim": "#c6c6c7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "divider-weight": "1px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["EB Garamond"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["EB Garamond"],
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .project-title-link:hover .underline-expand {
+            width: 100%;
+        }
+        .underline-expand {
+            width: 0%;
+            height: 1px;
+            background-color: #c9a84c;
+            transition: width 0.3s ease-in-out;
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full rounded-none border-b border-secondary bg-surface z-50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary">STUDIO</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps hover:opacity-80 transition-opacity">
+                Inquire
+            </button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop py-32">
+<!-- Section Header -->
+<div class="mb-24">
+<span class="font-label-caps text-label-caps text-secondary block mb-4">SELECTED WORKS</span>
+<h1 class="font-display-lg text-display-lg mb-8">Curating Digital Distinction</h1>
+<div class="w-full h-px bg-secondary"></div>
+</div>
+<!-- Portfolio Grid (Bento Style) -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Project 01 -->
+<div class="col-span-12 md:col-span-8 group">
+<div class="relative overflow-hidden aspect-[16/9] mb-6 border border-primary">
+<img alt="Architectural Interior" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A minimalist architectural interior featuring sharp geometric lines and stark shadows. The space is bathed in natural, high-contrast light that emphasizes the texture of concrete and glass. A single gold-trimmed furniture piece provides a luxurious accent. The overall aesthetic is clean, intellectual, and high-fashion gallery style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwZaPjOJyAMbaGVQMMm1NJxvGOz8_T-C6gkgvYtftMyi3qYsiitb5m3PNXuw4z3gZMFtEfOGAFt5n1WE74QkQOU7jOpbfwAxljfEC6PAia6vkSyAN1cAGINlsSp-m8dgshkH2uWn--X8vC9H7fO5dJJxcaLCxwyLpxwGmQyA6zXb37q34ich0mLE5w_bP_CfRoHnEDXML-G4Rvx4eUcv9vEhXUZkAcWpvEc23uFZZw2Dv2iqGgI17P8lgEm8D8eVBD8tBAs4f3e8gx"/>
+</div>
+<div class="flex flex-col items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">ARCHITECTURAL DESIGN</span>
+<a class="project-title-link inline-block" href="#">
+<h3 class="font-headline-lg text-headline-lg">Maison d'Ethereal</h3>
+<span class="underline-expand"></span>
+</a>
+</div>
+</div>
+<!-- Project 02 -->
+<div class="col-span-12 md:col-span-4 group mt-16 md:mt-32">
+<div class="relative overflow-hidden aspect-[3/4] mb-6 border border-primary">
+<img alt="Product Photography" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A macro shot of a luxury watch or high-end cosmetic bottle placed on a black marble surface. The lighting is soft and directional, highlighting the golden metallic details and crisp typography of the product. The composition is asymmetrical and framed by significant negative space. The mood is sophisticated and quiet." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCATJhz_LbArGk6LmAe6WckyEG0pi-SJAKx99E924R3PwLqDuCLXAq727Zrl9YCwvoqnKgnS34f9oLQzRZ2gXlbwHYtvzfIT5je67Q-my9B4N4e5h3X2vwZijAIw3N8Cd37chrNOybf0786bLrjIJPNZOH5M0pvyL2_cskN7gT6zthboSNWbivAkejATpY4Z4-2i34g0IB-R7-y5d3kr0KTfRAKd4P5ZnhzOJzuNdGfgRCxOkffkxXXiWC9QhpoSKPuGL7y0QkI7s7C"/>
+</div>
+<div class="flex flex-col items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">BRAND IDENTITY</span>
+<a class="project-title-link inline-block" href="#">
+<h3 class="font-headline-lg text-headline-lg">The Monolith Series</h3>
+<span class="underline-expand"></span>
+</a>
+</div>
+</div>
+<!-- Divider Line -->
+<div class="col-span-12 my-16">
+<div class="w-full h-px bg-secondary"></div>
+</div>
+<!-- Project 03 -->
+<div class="col-span-12 md:col-span-5 group">
+<div class="relative overflow-hidden aspect-square mb-6 border border-primary">
+<img alt="Minimalist Art" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A striking minimalist art piece depicting abstract shapes in high contrast black and white. The artwork is mounted on a pristine white gallery wall with no frame, emphasizing its geometric precision. Soft gallery spotlights cast subtle shadows on the floor. The image conveys a sense of intellectual rigor and timeless aesthetic value." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf2JOFRpPRT1saI4Vl4fLc04BvEmKm9IGmHgpP4s7_q7-fTXTFdngIdr9sVMvh-Q2H3iXj5mYOzTSrsvPPuQIauJ-qIn8-V9eUoHYD9NFaS5krMyuV9HF-LMmNPUZKZx3Vj-Yrjc6Jwkx-cHRz7YLkuMlyar88Nbb-X1m81EABOfsPeMydvrUZ2BlTxha36XLRdR60LeqcNvhjxW6_DBIipBWikevwEBpDWOfZwmfjaE7uu2WICO9nPuhOKtFAGUCNBMHOu8bOVwps"/>
+</div>
+<div class="flex flex-col items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">DIGITAL INSTALLATION</span>
+<a class="project-title-link inline-block" href="#">
+<h3 class="font-headline-lg text-headline-lg">Cipher &amp; Form</h3>
+<span class="underline-expand"></span>
+</a>
+</div>
+</div>
+<!-- Project 04 -->
+<div class="col-span-12 md:col-span-7 group md:mt-[-64px]">
+<div class="relative overflow-hidden aspect-[4/3] mb-6 border border-primary">
+<img alt="Editorial Design" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A high-fashion editorial spread laid out on a dark gray surface. The pages feature bold serif typography and high-contrast photography of modern couture. Champagne gold leaf accents are visible on the edge of the paper. The lighting is crisp and editorial, highlighting the premium quality of the print and the layout's minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQZV31Fwg4ZCnXKTNjhrHOgJfFDbKvSPW9W5wXc3hhvTeT_VKLL08mtf9DiO6vsHpDrkp-mW6j73C-mgj9pHihzK86DbPCJc9s6DG4ET6MGMSr_-m0iW-O5zNl9jOE3WFEJljq08BKgbVYberYzwNG7TsaIfBJwoU_-16cK8azcm1_zJcZ8f395zK-Rggey2uY-XLM-W8iz-N5JkpCG0l4B3i0L5bAn8Ju3eMKVpemHbdD2V_PHJ-hLHVuiD9nmNfRr1yzlberwTTV"/>
+</div>
+<div class="flex flex-col items-start">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2">EDITORIAL DIRECTION</span>
+<a class="project-title-link inline-block" href="#">
+<h3 class="font-headline-lg text-headline-lg">Vantage Collective</h3>
+<span class="underline-expand"></span>
+</a>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="mt-48 text-left border-l-4 border-secondary pl-12 py-12">
+<h2 class="font-headline-lg text-headline-lg mb-6">Have a project in mind?</h2>
+<p class="font-body-lg text-body-lg max-w-xl mb-10 text-on-surface-variant">
+                We partner with visionary brands to create enduring digital experiences. Let's build something exceptional.
+            </p>
+<button class="bg-primary text-on-primary px-10 py-4 font-label-caps text-label-caps tracking-widest hover:bg-secondary transition-colors uppercase">
+                Start a Conversation
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary w-full border-t border-secondary py-margin-desktop">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-start md:items-center space-y-8 md:space-y-0">
+<div class="font-headline-md text-headline-md text-on-primary">STUDIO</div>
+<div class="flex flex-wrap gap-8">
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70 hover:opacity-100 hover:text-secondary transition-all" href="#">LinkedIn</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-primary-fixed-variant opacity-70">
+                © 2024 STUDIO. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</body></html>
